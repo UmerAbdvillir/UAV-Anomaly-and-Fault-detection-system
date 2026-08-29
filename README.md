@@ -1,1 +1,1 @@
-# UAV-Anomaly-and-Fault-detection-system
+This project implements an end-to-end Python-based data processing, statistical profiling, and machine learning framework designed to analyze multi-modal flight telemetry from fixed-wing Unmanned Aerial Vehicles (CarbonZ UAVs). Utilizing the ALFA (Airborne Failure and Anomaly) dataset, the system processes sensor streams across 47 real-world test flights to detect, visualize, and classify flight anomalies across primary control surfaces (aileron, elevator, rudder) and propulsion systems (engine failure).
